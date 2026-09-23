@@ -36,7 +36,8 @@
     ../common/optional/noctalia.nix
     ../common/optional/screen-recorder.nix
     ../common/optional/samba.nix
-    ../common/optional/tailscale.nix
+    # ../common/optional/tailscale.nix
+    ../common/optional/netbird.nix
     ../common/optional/winbox.nix
   ];
 
