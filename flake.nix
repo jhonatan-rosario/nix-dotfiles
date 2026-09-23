@@ -8,6 +8,7 @@
       "https://noctalia.cachix.org"
       "https://claude-code.cachix.org"
       "https://codex-cli.cachix.org"
+      "https://herdr.cachix.org"
       # "https://zed.cachix.org"
     ];
 
@@ -16,6 +17,7 @@
       "noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4="
       "claude-code.cachix.org-1:YeXf2aNu7UTX8Vwrze0za1WEDS+4DuI2kVeWEE4fsRk="
       "codex-cli.cachix.org-1:1Br3H1hHoRYG22n//cGKJOk3cQXgYobUel6O8DgSing="
+      "herdr.cachix.org-1:3nH7IStRsS0ASfdonA0DCRR2ZrSCeWitZ7Kwew0cR4I="
       # "zed.cachix.org-1:/pHQ6dpMsAZk2DiP4WCL0p9YDNKWj2Q5FL20bNmw1cU="
     ];
 
@@ -81,7 +83,7 @@
 
     codex-cli.url = "github:sadjow/codex-cli-nix";
 
-    herdr.url = "github:ogulcancelik/herdr";
+    herdr.url = "github:herdrdev/herdr-nix";
 
     openspec.url = "github:Fission-AI/OpenSpec";
 
