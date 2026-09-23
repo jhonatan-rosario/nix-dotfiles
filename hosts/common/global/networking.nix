@@ -81,6 +81,7 @@
             interface-name = "wlp2s0";
             type = "wifi";
             uuid = "cf09a480-7621-4605-a0a1-2fa89d12cf8e";
+            autoconnect = "false";
           };
           ipv4 = {
             method = "auto";
@@ -94,6 +95,7 @@
           wifi = {
             mode = "infrastructure";
             ssid = "UNIVALE - TI";
+            powersave = "2";
           };
           wifi-security = {
             auth-alg = "open";
@@ -107,6 +109,7 @@
             interface-name = "wlp2s0";
             type = "wifi";
             uuid = "94aa6f85-7fe0-4101-82c7-18b18a2ec03e";
+            autoconnect-priority = "100";
           };
           ipv4 = {
             method = "auto";
@@ -120,6 +123,7 @@
           wifi = {
             mode = "infrastructure";
             ssid = "UNIVALE - TI - 5G";
+            powersave = "2";
           };
           wifi-security = {
             auth-alg = "open";
