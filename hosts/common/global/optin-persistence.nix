@@ -16,6 +16,7 @@
     "/persist" = {
       files = [
         "/etc/machine-id"
+        "/var/lib/systemd/credential.secret"
       ];
       directories = [
         "/var/lib/systemd/coredump"
