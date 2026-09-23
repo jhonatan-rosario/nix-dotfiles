@@ -47,7 +47,7 @@ let
 
     fi
   '';
-  gamemode = pkgs.writeShellScriptBin "gamemode" ''
+  hyprGamemode = pkgs.writeShellScriptBin "hypr-gamemode" ''
     set -e
     HYPRGAMEMODE=$(hyprctl getoption animations:enabled | awk 'NR==1{print $2}')
     if [ "$HYPRGAMEMODE" = 1 ] ; then
@@ -67,7 +67,7 @@ let
   '';
   ocrExe = lib.getExe ocr-extract-text;
   screenshotExe = lib.getExe screenshot-satty;
-  gamemodeExe = lib.getExe gamemode;
+  gamemodeExe = lib.getExe hyprGamemode;
 in
 {
   imports = [
@@ -84,7 +84,7 @@ in
     tesseract
     screenshot-satty
     ocr-extract-text
-    gamemode
+    hyprGamemode
   ];
 
   home.sessionVariables = {
@@ -135,6 +135,8 @@ in
         "match:title ^(filechooser)$, size 1555 865"
         "match:title ^(satty)$, float on"
         "match:title ^(satty)$, pin on"
+        "match:class ^(steam_app_.*)$, immediate on"
+        "match:class ^(gamescope)$, immediate on"
       ];
 
       layerrule = [

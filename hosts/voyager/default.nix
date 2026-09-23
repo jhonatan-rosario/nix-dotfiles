@@ -39,6 +39,7 @@
     # ../common/optional/tailscale.nix
     ../common/optional/netbird.nix
     ../common/optional/winbox.nix
+    ../common/optional/gaming.nix
     ../common/optional/qmk.nix
   ];
 

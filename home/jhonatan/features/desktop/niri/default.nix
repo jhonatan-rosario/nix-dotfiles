@@ -86,7 +86,7 @@ in
 
         # hyprland: input.follow_mouse = 2 (o foco segue o mouse sem levantar a
         # janela). max-scroll-amount="0%" limita ao que já está visível.
-        focus-follows-mouse._props.max-scroll-amount = "0%";
+        # focus-follows-mouse._props.max-scroll-amount = "0%";
 
         # hyprland: cursor.no_warps = true -> nada de warp-mouse-to-focus.
       };
@@ -246,6 +246,23 @@ in
           window-rule = {
             match._props.app-id = "^com\\.gabm\\.satty$";
             open-floating = true;
+          };
+        }
+
+        # Regras para Steam: janelas secundárias (amigos, configurações, etc.) como floating
+        {
+          window-rule = {
+            match._props.app-id = "^steam$";
+            match._props.title = "^(Friends List|Steam - News|Settings|Configurações|Properties|Propriedades|Screenshot Uploader|Steam Guard|Game Servers|Add Non-Steam Game).*$";
+            open-floating = true;
+          };
+        }
+
+        # Gamescope abre em tela cheia automaticamente
+        {
+          window-rule = {
+            match._props.app-id = "^gamescope$";
+            open-fullscreen = true;
           };
         }
       ];
