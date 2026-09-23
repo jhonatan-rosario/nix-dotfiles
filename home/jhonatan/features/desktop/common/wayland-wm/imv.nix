@@ -1,5 +1,12 @@
 {
-  programs.imv.enable = true;
+  programs.imv = {
+    enable = true;
+    settings = {
+      binds = {
+        "<Ctrl+c>" = "exec wl-copy < \"$imv_current_file\"";
+      };
+    };
+  };
 
   xdg.mimeApps = {
     associations.added = {
