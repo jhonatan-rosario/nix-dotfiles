@@ -10,7 +10,7 @@
     ./gtk.nix
     ./qt.nix
     ./onlyoffice.nix
-    ./brave.nix
+    ./google-chrome.nix
     ./obsidian.nix
     ./zenbrowser.nix
     ./remmina.nix
