@@ -50,6 +50,7 @@
 
   boot = {
     kernelPackages = pkgs.linuxPackages_latest;
+    supportedFilesystems = [ "ntfs" ];
     binfmt.emulatedSystems = [
       "aarch64-linux"
       "i686-linux"
