@@ -14,7 +14,7 @@
     # ./waybar.nix
     ./yazi.nix
     ./ghostty.nix
-    ./qutebrowser.nix
+    # ./qutebrowser.nix
     # ./ashell.nix
   ];
 
