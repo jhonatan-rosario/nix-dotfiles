@@ -58,9 +58,28 @@
   };
 
   powerManagement.powertop.enable = true;
+  # Impede que o Powertop coloque a placa Ethernet Realtek em suspensão
+  systemd.services.powertop.postStart = ''
+    echo "on" > /sys/bus/pci/devices/0000:01:00.0/power/control
+  '';
+
   programs = {
     dconf.enable = true;
     git.enable = true;
+  };
+
+  services.udisks2 = {
+    enable = true;
+    settings = {
+      "mount_options.conf" = {
+        defaults = {
+          ntfs_defaults = "uid=$UID,gid=$GID,windows_names";
+          ntfs_allow = "uid=$UID,gid=$GID,umask,dmask,fmask,locale,norecover,ignore_case,windows_names,compression,nocompression,nocache,sync,force";
+          "ntfs:ntfs3_defaults" = "uid=$UID,gid=$GID,force";
+          "ntfs:ntfs3_allow" = "uid=$UID,gid=$GID,umask,dmask,fmask,locale,norecover,ignore_case,windows_names,compression,nocompression,nocache,sync,force,discard,iocharset";
+        };
+      };
+    };
   };
 
   # Lid settings

@@ -3,5 +3,6 @@
     openssl
     e2fsprogs
     parted
+    ntfs3g
   ];
 }
