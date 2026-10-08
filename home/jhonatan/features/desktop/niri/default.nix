@@ -49,7 +49,6 @@ in
       grim
       slurp
       wayfreeze
-      satty
       tesseract
       jq
       wl-clipboard
@@ -146,8 +145,6 @@ in
       # de usuário atrelado ao graphical-session.target.
       spawn-at-startup = lib.getExe' config.programs.noctalia.package "noctalia";
 
-      screenshot-path = "~/Pictures/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png";
-
       hotkey-overlay.skip-at-startup = { };
 
       cursor = {
@@ -241,13 +238,6 @@ in
           };
         }
 
-        # hyprland: windowrule satty -> float + pin
-        {
-          window-rule = {
-            match._props.app-id = "^com\\.gabm\\.satty$";
-            open-floating = true;
-          };
-        }
 
         # Regras para Steam: janelas secundárias (amigos, configurações, etc.) como floating
         {

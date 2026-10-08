@@ -25,7 +25,6 @@ let
   # argumento é uma string separada.
   zeditorExe = lib.getExe' config.programs.zed-editor.package "zeditor";
 
-  screenshotExe = lib.getExe scripts.niri-screenshot;
   ocrExe = lib.getExe scripts.niri-ocr;
   colorpickerExe = lib.getExe scripts.niri-colorpicker;
   gamemodeExe = lib.getExe scripts.niri-gamemode;
@@ -193,20 +192,12 @@ in
   "XF86AudioStop" = noctaliaLocked "media stop";
 
   # ---- Captura de tela, OCR e conta-gotas --------------------------------
-  # hyprland: ,Print -> screenshot-satty area
-  "Print".spawn = [
-    screenshotExe
-    "region"
-  ];
-  # hyprland: SUPERSHIFT+Print -> screenshot-satty output
-  "Mod+Shift+Print".spawn = [
-    screenshotExe
-    "output"
-  ];
-  # UI nativa do niri (congela a tela; salva em ~/Pictures/Screenshots)
-  "Mod+Print".screenshot = { };
-  "Ctrl+Print".screenshot-screen = { };
-  "Alt+Print".screenshot-window = { };
+  # Noctalia screenshot IPC (interativo com anotação integrada)
+  "Print" = noctalia "screenshot-region";
+  "Mod+Shift+Print" = noctalia "screenshot-fullscreen";
+  "Mod+Print" = noctalia "screenshot-fullscreen pick";
+  "Ctrl+Print" = noctalia "screenshot-fullscreen all";
+  "Mod+Alt+Print" = noctalia "screenshot-annotate";
   # hyprland: SUPERSHIFT+t
   "Mod+Shift+T".spawn = ocrExe;
   # hyprland: SUPERSHIFT+c -> hyprpicker -a

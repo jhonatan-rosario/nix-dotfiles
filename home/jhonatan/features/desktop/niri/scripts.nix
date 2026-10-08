@@ -9,7 +9,6 @@ let
   grimExe = lib.getExe pkgs.grim;
   slurpExe = lib.getExe pkgs.slurp;
   wayfreezeExe = lib.getExe pkgs.wayfreeze;
-  sattyExe = lib.getExe pkgs.satty;
   tesseractExe = lib.getExe pkgs.tesseract;
   jqExe = lib.getExe pkgs.jq;
   niriExe = lib.getExe pkgs.niri;
@@ -17,41 +16,6 @@ let
   notifySendExe = lib.getExe' pkgs.libnotify "notify-send";
 in
 {
-  # Print / Mod+Shift+Print: captura e abre no satty para anotação.
-  niri-screenshot = pkgs.writeShellScriptBin "niri-screenshot" ''
-    set -eu
-
-    # "region" (padrão) ou "output".
-    MODE="''${1:-region}"
-
-    TEMP_DIR=$(mktemp -d)
-    FILE="$TEMP_DIR/screenshot.png"
-    trap 'rm -rf "$TEMP_DIR"' EXIT
-
-    case "$MODE" in
-      region)
-        ${wayfreezeExe} --hide-cursor &
-        FREEZE_PID=$!
-        trap 'kill "$FREEZE_PID" 2>/dev/null || true; rm -rf "$TEMP_DIR"' EXIT
-        sleep 0.1
-
-        GEOMETRY=$(${slurpExe} -d) || exit 0
-        ${grimExe} -g "$GEOMETRY" "$FILE"
-        kill "$FREEZE_PID" 2>/dev/null || true
-        ;;
-      output)
-        OUTPUT=$(${niriExe} msg --json focused-output | ${jqExe} -r '.name')
-        ${grimExe} -o "$OUTPUT" "$FILE"
-        ;;
-      *)
-        echo "uso: niri-screenshot [region|output]" >&2
-        exit 1
-        ;;
-    esac
-
-    ${wlCopyExe} --type image/png < "$FILE"
-    ${sattyExe} --filename "$FILE"
-  '';
 
   # Mod+Shift+T: OCR da região selecionada para a área de transferência.
   niri-ocr = pkgs.writeShellScriptBin "niri-ocr" ''

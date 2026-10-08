@@ -20,18 +20,18 @@ in
   programs.noctalia = {
     enable = true;
     settings = {
-      settingsVersion = 1;
-
       plugins = {
-        sources = [
+        source = [
           {
             enabled = true;
-            name = "Official Noctalia Plugins";
+            kind = "git";
+            name = "Official";
             url = "https://github.com/noctalia-dev/official-plugins";
           }
           {
             enabled = true;
-            name = "Community Noctalia Plugins";
+            kind = "git";
+            name = "Community";
             url = "https://github.com/noctalia-dev/community-plugins";
           }
         ];
@@ -52,6 +52,25 @@ in
 
         greeter_sync = {
           auto_sync = true;
+        };
+
+        keyboard_layout = {
+          custom_labels = {
+            "English (US, intl., with dead keys)" = "US (Intl)";
+            "English (intl., with AltGr dead keys)" = "US";
+            "Portuguese (Brazil)" = "PT";
+          };
+        };
+
+        screenshot = {
+          save_to_file = true;
+          copy_to_clipboard = true;
+          directory = "~/Pictures/Screenshots";
+          filename_pattern = "Screenshot from %Y-%m-%d %H-%M-%S";
+          annotate = true;
+          show_cursor = false;
+          close_on_copy = true;
+          close_on_save = true;
         };
       };
 
@@ -172,54 +191,13 @@ in
 
         keyboard_layout = {
           hide_when_single_layout = true;
-          custom_labels = {
-            "English (US, intl., with dead keys)" = "US (Intl)";
-            "English (intl., with AltGr dead keys)" = "US";
-            "Portuguese (Brazil)" = "PT";
-          };
         };
       };
 
       lockscreen_widgets = {
         enabled = true;
         schema_version = 2;
-        widget_order = [
-          "lockscreen-widget-0000000000000001"
-          "lockscreen-widget-0000000000000002"
-        ];
-
-        widgets = {
-          widget.lockscreen-widget-0000000000000001 = {
-            box_height = 128.0;
-            box_width = 416.0;
-            cx = 968.0;
-            cy = 124.0;
-            rotation = 0.0;
-            type = "clock";
-
-            settings = {
-              background = false;
-              center_text = true;
-              clock_style = "digital";
-            };
-          };
-
-          widget.lockscreen-widget-0000000000000002 = {
-            box_height = 64.0;
-            box_width = 192.0;
-            cx = 966.0;
-            cy = 196.0;
-            rotation = 0.0;
-            type = "weather";
-
-            settings = {
-              background = false;
-              show_forecast = false;
-            };
-          };
-        };
       };
-
     };
   };
 }
