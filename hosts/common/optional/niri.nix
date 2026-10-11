@@ -82,14 +82,15 @@
   # O greeter (greetd + noctalia-greeter) vem de ../optional/hyprland.nix.
   # `inputs.noctalia-greeter.nixosModules.default` é um módulo anônimo, então
   # importá-lo dos dois arquivos duplicaria a definição de
-  # `programs.noctalia-greeter.package`. Se você comentar a importação do
+  # `services.displayManager.noctalia-greeter.package`. Se você comentar a importação do
   # hyprland em hosts/voyager/default.nix, descomente o bloco abaixo para o
   # sistema continuar tendo tela de login.
   #
   # imports = [ inputs.noctalia-greeter.nixosModules.default ];
   #
-  # programs.noctalia-greeter = {
+  # services.displayManager.noctalia-greeter = {
   #   enable = true;
+  #   passwordless-sync-users = lib.attrNames (lib.filterAttrs (_: u: u.isNormalUser) config.users.users);
   #   greeter-args = "";
   #   settings = {
   #     session.default = "Niri";

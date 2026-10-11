@@ -1,5 +1,6 @@
 {
   lib,
+  config,
   inputs,
   pkgs,
   ...
@@ -31,8 +32,9 @@
   services.gvfs.enable = true; # Mount, trash, and other functionalities
   services.tumbler.enable = true; # Thumbnail support for images
 
-  programs.noctalia-greeter = {
+  services.displayManager.noctalia-greeter = {
     enable = true;
+    passwordless-sync-users = lib.attrNames (lib.filterAttrs (_: u: u.isNormalUser) config.users.users);
 
     # Optional configuration
     greeter-args = "";
