@@ -17,6 +17,7 @@ in
     ./fzf.nix
     ./gpg.nix
     ./atuin.nix
+    ./yt-dlp.nix
     # ./nix-alien.nix
     # ./direnv.nix
     # ./gh.nix

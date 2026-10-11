@@ -62,6 +62,8 @@ in
         mutt = mkIf hasNeomutt "neomutt";
         m = mutt;
 
+        ytdl = "yt-dlp";
+        ytdla = "yt-dlp -x --audio-format mp3";
       };
       shellAliases = {
         # Clear screen and scrollback
