@@ -18,6 +18,7 @@ in
     ./gpg.nix
     ./atuin.nix
     ./yt-dlp.nix
+    ./superfile.nix
     # ./nix-alien.nix
     # ./direnv.nix
     # ./gh.nix
