@@ -71,6 +71,7 @@ in
           show_cursor = false;
           close_on_copy = true;
           close_on_save = true;
+          confirm_region = true;
         };
       };
 
