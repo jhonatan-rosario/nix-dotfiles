@@ -22,6 +22,7 @@ let
     "browser.download.useDownloadDir" = false;
     "intl.accept_languages" = "pt-br,en-us,en";
     "devtools.toolbox.host" = "right";
+    "toolkit.legacyUserProfileCustomizations.stylesheets" = true;
     # ...
   };
 
@@ -32,6 +33,7 @@ let
     (extension "corretor" "pt-BR@dictionaries.addons.mozilla.org")
     (extension "ublock-origin" "uBlock0@raymondhill.net")
     (extension "bitwarden-password-manager" "{446900e4-71c2-419f-a6a7-df9c091e268b}")
+    (extension "pywalfox" "pywalfox@frewacom.org")
     # ...
   ];
 

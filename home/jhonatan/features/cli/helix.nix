@@ -5,6 +5,7 @@
   programs.helix = {
     enable = true;
     settings = {
+      theme = "noctalia";
       editor = {
         soft-wrap.enable = true;
         color-modes = true;

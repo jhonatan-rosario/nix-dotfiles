@@ -72,8 +72,8 @@
 
       theme = {
         mode = "system";
-        light = "Catppuccin Latte";
-        dark = "Catppuccin Mocha";
+        light = "Noctalia Light";
+        dark = "Noctalia Dark";
       };
 
       icon_theme = {

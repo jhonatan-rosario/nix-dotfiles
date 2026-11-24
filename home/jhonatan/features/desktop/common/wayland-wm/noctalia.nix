@@ -25,14 +25,14 @@ in
           {
             enabled = true;
             kind = "git";
-            name = "Official";
-            url = "https://github.com/noctalia-dev/official-plugins";
+            name = "official";
+            location = "https://github.com/noctalia-dev/official-plugins";
           }
           {
             enabled = true;
             kind = "git";
-            name = "Community";
-            url = "https://github.com/noctalia-dev/community-plugins";
+            name = "community";
+            location = "https://github.com/noctalia-dev/community-plugins";
           }
         ];
 
@@ -80,9 +80,40 @@ in
         source = "builtin";
         builtin = "Catppuccin";
 
-        # Gera ~/.config/niri/noctalia.kdl com a paleta ativa. O config.kdl do
-        # niri já faz `include optional=true` desse arquivo.
-        templates.builtin_ids = [ "niri" ];
+        templates = {
+          enable_builtin_templates = true;
+          builtin_ids = [
+            "alacritty"
+            "btop"
+            "cava"
+            "ghostty"
+            "gtk3"
+            "gtk4"
+            "helix"
+            "kitty"
+            "niri"
+            "qt"
+            "kcolorscheme"
+            "starship"
+          ];
+          enable_community_templates = true;
+          community_ids = [
+            "bat"
+            "claude-code"
+            "codex"
+            "fastfetch"
+            "fzf"
+            "herdr"
+            "micro"
+            "pywalfox"
+            "qutebrowser"
+            "superfile"
+            "yazi"
+            "zathura"
+            "zed"
+            "zen-browser"
+          ];
+        };
       };
 
       wallpaper = {
