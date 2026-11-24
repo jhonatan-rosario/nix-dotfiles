@@ -45,21 +45,21 @@
           name = "work";
           outputs = [
             {
-              criteria = "eDP-1";
+              criteria = "DP-1";
               status = "enable";
               position = "0,0";
               scale = 1.0;
             }
             {
-              criteria = "DP-1";
+              criteria = "HDMI-A-1";
               status = "enable";
               position = "1920,0";
               scale = 1.0;
             }
             {
-              criteria = "HDMI-A-1";
+              criteria = "eDP-1";
               status = "enable";
-              position = "3840,0";
+              position = "0,1080";
               scale = 1.0;
             }
           ];
