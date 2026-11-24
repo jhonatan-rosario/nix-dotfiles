@@ -2,6 +2,7 @@
 let
   system = pkgs.stdenv.hostPlatform.system;
   herdr = inputs.herdr.packages.${system}.default;
+  tuios = inputs.tuios.packages.${system}.default;
 in
 {
   imports = [
@@ -68,6 +69,8 @@ in
     traceroute # Tracks the routue by packets over an IP network
 
     herdr # Better Tmux - Terminal workspace manager for AI coding agents
+    # ponytail: package-only install; add declarative ~/.config/tuios/config.toml when custom keybinds/hosts are needed
+    tuios # Terminal UI Operating System (https://tuios.dev)
     resterm # Terminal-based REST client
   ];
 
@@ -75,6 +78,8 @@ in
     directories = [
       ".config/herdr"
       ".local/state/herdr"
+      ".config/tuios"
+      ".local/state/tuios"
     ];
   };
 }

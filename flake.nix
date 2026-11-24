@@ -85,6 +85,8 @@
 
     herdr.url = "github:herdrdev/herdr-nix";
 
+    tuios.url = "github:Gaurav-Gosain/tuios";
+
     openspec.url = "github:Fission-AI/OpenSpec";
 
   };
