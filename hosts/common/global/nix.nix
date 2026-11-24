@@ -9,7 +9,7 @@ let
 in
 {
   nix = {
-    package = pkgs.nixVersions.nix_2_31;
+    package = pkgs.nixVersions.nix_2_34;
 
     settings = {
       trusted-users = [

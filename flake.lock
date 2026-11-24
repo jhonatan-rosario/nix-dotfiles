@@ -294,16 +294,15 @@
         ]
       },
       "locked": {
-        "lastModified": 1783863459,
-        "narHash": "sha256-0ja984sP97imi0Z13A0JEH4whNl4LjgvF8AMPAuAe8Q=",
-        "owner": "jhonatan-rosario",
+        "lastModified": 1792739756,
+        "narHash": "sha256-s0TeXWG5Ci75Y/Hzon0Z7NrN/fG773Rc54/z6oPFszQ=",
+        "owner": "nix-community",
         "repo": "impermanence",
-        "rev": "ef57d9c332d0631967d1705c6ae396eb6e03007d",
+        "rev": "fa627f4c8b8e92f58f58a73d99ee4e1304e64eb2",
         "type": "github"
       },
       "original": {
-        "owner": "jhonatan-rosario",
-        "ref": "fix/lib-take",
+        "owner": "nix-community",
         "repo": "impermanence",
         "type": "github"
       }

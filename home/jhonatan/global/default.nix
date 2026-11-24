@@ -8,7 +8,6 @@
 }:
 {
   imports = [
-    inputs.impermanence.homeManagerModules.impermanence
     # inputs.sops-nix.homeManagerModules.sops
     ../features/cli
   ]
