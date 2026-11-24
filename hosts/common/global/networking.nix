@@ -21,6 +21,7 @@
   # Enable networking
   networking.networkmanager = {
     enable = true;
+    wifi.powersave = false;
     # unmanaged = [ "wlp0s20f3" ];
     ensureProfiles = {
       environmentFiles = [ config.sops.secrets.wireless-env.path ];

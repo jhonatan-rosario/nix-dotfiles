@@ -58,9 +58,10 @@
   };
 
   powerManagement.powertop.enable = true;
-  # Impede que o Powertop coloque a placa Ethernet Realtek em suspensão
+  # Impede que o Powertop coloque a placa Ethernet Realtek e o Wi-Fi MediaTek em suspensão
   systemd.services.powertop.postStart = ''
     echo "on" > /sys/bus/pci/devices/0000:01:00.0/power/control
+    echo "on" > /sys/bus/pci/devices/0000:02:00.0/power/control
   '';
 
   programs = {
