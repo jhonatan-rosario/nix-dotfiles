@@ -30,6 +30,8 @@ in
     gtk4.theme = config.gtk.theme;
   };
 
+  home.packages = [ pkgs.adw-gtk3 ];
+
   # home.file = {
   #   ".icons/Papirus".source = "${pkgs.papirus-icon-theme}/share/icons/Papirus-Dark";
   # };

@@ -45,6 +45,7 @@
       FLAKE = "$HOME/nix";
       NIXPKGS_ALLOW_UNFREE = "1";
       NIXOS_OZONE_WL = "1";
+      GTK_IM_MODULE = "simple"; # Para corrigir problema de dead keys no terminal ghostty
       XCOMPOSEFILE = "${config.home.homeDirectory}/.XCompose";
     };
 

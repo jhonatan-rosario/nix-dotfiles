@@ -24,6 +24,8 @@
     anydesk
     jetbrains.datagrip
     galaxy-buds-client
+    losslesscut-bin
+    shotcut
     # winboat
     # bitwarden-desktop # Problema no build versão 2026.2.1
     # dbeaver-bin
