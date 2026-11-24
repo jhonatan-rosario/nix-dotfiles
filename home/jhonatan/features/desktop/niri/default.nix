@@ -98,9 +98,10 @@ in
           { proportion = 0.33333; }
           { proportion = 0.5; }
           { proportion = 0.66667; }
+          { proportion = 1.0; }
         ];
 
-        default-column-width.proportion = 0.5;
+        default-column-width.proportion = 1.0;
 
         # O hyprland desenhava borda em todas as janelas (border_size 2), então
         # usamos `border` em vez do focus-ring (que só marca a janela ativa).
@@ -189,6 +190,12 @@ in
       # Nós que aparecem mais de uma vez (ou cuja ordem relativa importa) vão em
       # `_children`, que o gerador emite na ordem da lista.
       _children = [
+        {
+          window-rule = {
+            open-maximized-to-edges = false;
+          };
+        }
+
         # Coloca apenas o backdrop do noctalia no fundo da Overview do Niri.
         # O wallpaper principal (noctalia-wallpaper) renderiza no desktop normalmente.
         {
