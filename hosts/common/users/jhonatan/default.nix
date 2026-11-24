@@ -45,6 +45,33 @@ in
   };
 
   security.sudo.enable = true;
+  security.sudo.extraRules = [
+    {
+      users = [ "jhonatan" ];
+      commands = [
+        {
+          command = "/run/current-system/sw/bin/nixos-rebuild";
+          options = [ "NOPASSWD" ];
+        }
+        {
+          command = "/home/jhonatan/.nix-profile/bin/nh os *";
+          options = [ "NOPASSWD" ];
+        }
+        {
+          command = "/run/current-system/sw/bin/nh os *";
+          options = [ "NOPASSWD" ];
+        }
+        {
+          command = "/nix/store/*/bin/nh __privileged *";
+          options = [ "NOPASSWD" ];
+        }
+        {
+          command = "/nix/store/*/bin/switch-to-configuration *";
+          options = [ "NOPASSWD" ];
+        }
+      ];
+    }
+  ];
 
   home-manager = {
     sharedModules = [
