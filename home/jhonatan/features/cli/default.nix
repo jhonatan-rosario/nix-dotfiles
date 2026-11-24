@@ -19,6 +19,7 @@ in
     ./atuin.nix
     ./yt-dlp.nix
     ./superfile.nix
+    ./posting.nix
     # ./nix-alien.nix
     # ./direnv.nix
     # ./gh.nix
