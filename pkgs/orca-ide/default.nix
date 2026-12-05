@@ -2,11 +2,11 @@
 
 let
   pname = "orca-ide";
-  version = "1.4.161";
+  version = "1.4.285";
 
   src = fetchurl {
     url = "https://github.com/stablyai/orca/releases/download/v${version}/orca-linux.AppImage";
-    sha256 = "05ngy2alygs5w40skghn03y8zsivi0snya99kjs68xnjyxx4cqf3";
+    sha256 = "05q93iwp74zwlzpmh9s1c60cavnyvdi3ma8idwkpdv52nsannpmx";
   };
 
   appimageContents = pkgs.appimageTools.extract { inherit pname version src; };
@@ -18,7 +18,7 @@ pkgs.appimageTools.wrapType2 {
     install -m 444 -D ${appimageContents}/orca-ide.desktop $out/share/applications/orca-ide.desktop
     install -m 444 -D ${appimageContents}/usr/share/icons/hicolor/512x512/apps/orca-ide.png $out/share/icons/hicolor/512x512/apps/orca-ide.png
     substituteInPlace $out/share/applications/orca-ide.desktop \
-      --replace-fail 'Exec=AppRun --no-sandbox %U' 'Exec=${pname} %U'
+      --replace-fail 'Exec=AppRun %U' 'Exec=${pname} %U'
   '';
 
   meta = with pkgs.lib; {
