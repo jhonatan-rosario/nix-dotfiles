@@ -38,7 +38,7 @@
     ../common/optional/samba.nix
     # ../common/optional/tailscale.nix
     ../common/optional/netbird.nix
-    ../common/optional/winbox.nix
+    # ../common/optional/winbox.nix // is not an ELF! This is a security risk
     ../common/optional/gaming.nix
     ../common/optional/qmk.nix
   ];

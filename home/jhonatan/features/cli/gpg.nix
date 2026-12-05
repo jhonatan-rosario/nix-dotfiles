@@ -3,7 +3,7 @@
   ...
 }:
 {
-  home.packages = [ pkgs.gcr ]; # fix: pinentry-gnome3
+  home.packages = [ pkgs.gcr_4 ]; # fix: pinentry-gnome3
 
   # services.gpg-agent = {
   #   enable = true;
