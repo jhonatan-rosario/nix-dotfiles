@@ -141,6 +141,32 @@ in
       };
 
       opener = {
+        edit = [
+          {
+            run = "zeditor %s";
+            desc = "Zed";
+            orphan = true;
+            for = "unix";
+          }
+          {
+            run = "hx %s";
+            desc = "Helix (hx)";
+            block = true;
+            for = "unix";
+          }
+          {
+            run = "micro %s";
+            desc = "Micro";
+            block = true;
+            for = "unix";
+          }
+          {
+            run = "nano %s";
+            desc = "Nano";
+            block = true;
+            for = "unix";
+          }
+        ];
         set-wallpaper = [
           {
             run = "${noctalia} wallpaper-set %s1";
@@ -154,8 +180,9 @@ in
           {
             mime = "image/*";
             use = [
-              "set-wallpaper"
               "open"
+              "set-wallpaper"
+              "reveal"
             ];
           }
         ];
