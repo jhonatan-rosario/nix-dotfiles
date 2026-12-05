@@ -5,6 +5,7 @@
 }:
 let
   system = pkgs.stdenv.hostPlatform.system;
+  antigravity = inputs.antigravity.packages.${system}.antigravity;
   antigravity-cli = inputs.antigravity.packages.${system}.antigravity-cli;
   claude-code = inputs.claude-code.packages.${system}.default;
   codex-cli = inputs.codex-cli.packages.${system}.default;
@@ -41,6 +42,7 @@ in
   home.packages = with pkgs; [
     bun
     nodejs_24
+    antigravity
     antigravity-cli
     claude-code
     codex-cli
