@@ -228,6 +228,7 @@ in
             _children = [
               { match._props.title = "^Picture-in-Picture$"; }
               { match._props.title = "^Picture in picture$"; }
+              { match._props.title = "^Picture-in-picture$"; }
             ];
             open-floating = true;
             default-column-width.fixed = 730;
