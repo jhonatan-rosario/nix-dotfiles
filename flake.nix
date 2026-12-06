@@ -78,6 +78,7 @@
     # zed.url = "github:zed-industries/zed";
 
     antigravity.url = "github:Hy4ri/antigravity-flake";
+    openbot.url = "github:nightly-labs/openbot";
 
     claude-code.url = "github:sadjow/claude-code-nix";
 

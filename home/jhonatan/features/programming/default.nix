@@ -10,6 +10,7 @@ let
   claude-code = inputs.claude-code.packages.${system}.default;
   codex-cli = inputs.codex-cli.packages.${system}.default;
   openspec = inputs.openspec.packages.${system}.default;
+  openbot = inputs.openbot.packages.${system}.openbot;
 in
 {
   imports = [
@@ -25,6 +26,8 @@ in
       ".config/Antigravity IDE"
       ".claude"
       ".codex"
+      ".config/OpenBot"
+      "OpenBot"
     ];
     files = [
       ".claude.json"
@@ -47,6 +50,7 @@ in
     claude-code
     codex-cli
     orca-ide
+    openbot
     openspec
   ];
 
