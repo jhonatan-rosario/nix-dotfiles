@@ -28,6 +28,8 @@ in
       ".codex"
       ".config/OpenBot"
       "OpenBot"
+      ".config/orca"
+      ".orca"
     ];
     files = [
       ".claude.json"
