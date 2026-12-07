@@ -152,12 +152,12 @@ in
   "Mod+Z" = (defaultApp "inode/directory") // {
     _props.hotkey-overlay-title = "Gerenciador de arquivos";
   };
-  # hyprland: SUPER+SPACE -> hyprctl switchxkblayout all next
-  "Mod+Space".switch-layout = "next";
+  # hyprland: CTRL+SHIFT+SPACE -> hyprctl switchxkblayout all next
+  "Ctrl+Shift+Space".switch-layout = "next";
 
   # ---- Noctalia (paridade com hyprland-with-noctalia.nix) ----------------
-  # hyprland: ALT_L+SPACE
-  "Alt+Space" = noctalia "panel-toggle launcher";
+  # hyprland: SUPER+SPACE
+  "Mod+Space" = noctalia "panel-toggle launcher";
   # hyprland: ALT+F4
   "Alt+F4" = noctalia "panel-toggle session";
   # Bloqueio de tela: Mod+Alt+BackSpace (libera Mod+Alt+L para focar monitor direito)

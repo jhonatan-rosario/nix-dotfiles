@@ -246,7 +246,7 @@ in
           "SUPER,z,exec,${defaultApp "inode/directory"}"
 
           # Switch keyboard layout
-          "SUPER,SPACE,exec,hyprctl switchxkblayout all next"
+          "CTRLSHIFT,SPACE,exec,hyprctl switchxkblayout all next"
 
           # Hyprpicker
           "SUPERSHIFT,c,exec,hyprpicker -a"

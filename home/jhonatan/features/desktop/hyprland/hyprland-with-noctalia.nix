@@ -54,7 +54,7 @@
           "SUPER,l,exec,${noctalia} session lock"
 
           # Program bindings
-          "ALT_L,SPACE,exec,${noctalia} panel-toggle launcher"
+          "SUPER,SPACE,exec,${noctalia} panel-toggle launcher"
           "SUPER,v,exec,${noctalia} panel-toggle clipboard"
 
           # Window Switcher
